@@ -1,6 +1,7 @@
 # 🥂 Mateus | By Order of the Peaky Blinders  
 
-![Banner Peaky Blinders](./banner.png)
+![Banner Peaky Blinders](banner.png)
+
 
 > *"I don’t pay for suits. My suits are on the house — or the house burns down."*  
 > ― Thomas Shelby  
